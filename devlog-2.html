@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devlog #2: A New Direction – AfterFrost</title>
+<meta name="description" content="AfterFrost devlog #2: a new direction – AfterFrost becomes a hardcore first-person PvPvE extraction shooter.">
+<meta property="og:title" content="AfterFrost – Devlog #2: A New Direction">
+<meta property="og:description" content="AfterFrost becomes an extraction shooter: what changes, what stays and why.">
+<meta property="og:image" content="img/shot-3.jpg">
+<meta name="theme-color" content="#0d141c">
+<!-- Keine externen Schriften, keine Tracker, keine Cookies: nichts wird von fremden Servern geladen. -->
+<style>
+  :root {
+    --bg: #0d141c; --bg-2: #131d28; --panel: #172331; --line: #26384a;
+    --text: #e8eef4; --muted: #9fb0c0; --ice: #a9d4ee; --accent: #e8a54a;
+    --display: "Bahnschrift", "DIN Alternate", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+    --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--body); }
+  a { color: var(--ice); }
+  img { max-width: 100%; height: auto; display: block; }
+  html[lang="de"] [lang="en"]:not(html) { display: none !important; }
+  html[lang="en"] [lang="de"]:not(html) { display: none !important; }
+
+  header.top { border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  .mark { font: 600 15px/1 var(--display); letter-spacing: .28em; text-transform: uppercase; color: var(--text); text-decoration: none; }
+  .langs button { background: none; border: 1px solid var(--line); color: var(--muted); font: 600 13px/1 var(--body); padding: 7px 10px; cursor: pointer; border-radius: 4px; }
+  .langs button[aria-pressed="true"] { color: var(--text); border-color: var(--ice); }
+
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  .back { font-size: 15px; }
+  .kicker { font: 600 13px/1 var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--ice); margin: 28px 0 12px; }
+  h1 { font: 700 clamp(32px, 5.5vw, 52px)/1.05 var(--display); letter-spacing: .02em; text-transform: uppercase; margin: 0 0 12px; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 32px; }
+  article p { margin: 0 0 20px; color: #d6e2ec; }
+  article p.intro { font-size: 19px; color: #e1eaf2; }
+  figure { margin: 8px 0 32px; }
+  figure .frame { position: relative; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--panel); }
+  figure .tag { position: absolute; left: 10px; bottom: 10px; font: 600 11px/1 var(--body); letter-spacing: .1em; text-transform: uppercase; background: rgba(13,20,28,.8); color: var(--text); padding: 5px 7px; border-radius: 3px; }
+  figure.map .frame { max-width: 480px; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .note { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 36px; color: var(--muted); font-size: 15px; }
+
+  footer { padding: 40px 0 60px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 28px; justify-content: space-between; }
+  footer nav a { margin-right: 18px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html">AfterFrost</a>
+    <div class="langs" role="group" aria-label="Sprache / Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="de" aria-pressed="false">DE</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<p class="back"><a href="index.html#devlog" data-langlink><span lang="en">← Back</span><span lang="de">← Zurück</span></a></p>
+<!-- ===== English ===== -->
+<article lang="en">
+<p class="kicker">Devlog #2</p>
+<h1>A New Direction – AfterFrost Becomes an Extraction Shooter</h1>
+<p class="meta"><time datetime="2026-11-29">29 Nov 2026</time> · <em>Devlog #2 · project update</em></p>
+<p class="intro">Short version: AfterFrost is no longer an open-world survival game. It's becoming a hardcore first-person PvPvE extraction shooter.</p>
+<p><strong>What that means.</strong> You prepare your gear, go into the frozen city on a raid, search for loot – and try to reach a way out. Make it out, and what you carry goes into your stash. Die, and everything you brought and found stays behind. The infected are there, the cold is there, and so are other players looking for the same things you are.</p>
+<p><strong>Why the change?</strong> AfterFrost is a one-person project. A huge, persistent world would have taken years before anyone could actually play it. Raids are focused: every session has a start, a goal and an ending, and every decision counts – what you take, which way you go, when you leave. It also gets me to something playable much sooner.</p>
+<figure>
+<div class="frame"><img src="img/shot-3.jpg" width="1920" height="1080" alt="Stairs leading up from a dark, abandoned metro station. Pre-alpha, in-engine."><span class="tag">Pre-alpha · In-engine</span></div>
+<figcaption>The way out is never far – but never safe. Test scene – pre-alpha, in-engine; the 3D kit counts as AI-generated content.</figcaption>
+</figure>
+<p><strong>What stays.</strong> First person only. The abandoned city in deep winter. Cold as a constant enemy, injuries that matter, the infected reacting to noise, and a server that makes every decision. And this page stays honest about what actually works.</p>
+<p><strong>What goes.</strong> The giant persistent island from <a href="devlog-1.html">Devlog #1</a> is shelved. Instead of one huge map, the plan is smaller, denser areas built with care. Sizes and details are still open.</p>
+<p><strong>What's next.</strong> Right now I'm building the core of a raid: going in, looting, extracting or dying, and getting the result into your stash exactly once. I'll show it here when it actually runs – not before, and without dates I can't keep.</p>
+<p><strong>Your turn:</strong> What would you never leave behind on a raid – a weapon, warm clothes, or something to treat wounds?</p>
+<p class="note"><em>AfterFrost is a working title. All images: pre-alpha, in-engine. I use AI assistants for code, tools and documentation; some purchased 3D assets count as AI-generated content.</em></p>
+</article>
+<!-- ===== Deutsch ===== -->
+<article lang="de">
+<p class="kicker">Devlog #2</p>
+<h1>Neue Richtung – AfterFrost wird ein Extraction-Shooter</h1>
+<p class="meta"><time datetime="2026-11-29">29.11.2026</time> · <em>Devlog #2 · Projekt-Update</em></p>
+<p class="intro">Kurz gesagt: AfterFrost ist kein Open-World-Survival-Spiel mehr. Es wird ein kompromissloser PvPvE-Extraction-Shooter aus der Ego-Perspektive.</p>
+<p><strong>Was das heißt.</strong> Du stellst deine Ausrüstung zusammen, gehst auf einen Raid in die eingefrorene Stadt, suchst Beute – und versuchst, einen Ausgang zu erreichen. Schaffst du es hinaus, kommt in dein Lager, was du trägst. Stirbst du, bleibt alles liegen, was du dabeihattest und gefunden hast. Die Infizierten sind da, die Kälte ist da, und andere Spieler suchen dasselbe wie du.</p>
+<p><strong>Warum der Wechsel?</strong> AfterFrost ist ein Ein-Personen-Projekt. Eine riesige, dauerhafte Welt hätte Jahre gebraucht, bevor jemand sie wirklich spielen kann. Raids sind fokussiert: Jede Runde hat einen Anfang, ein Ziel und ein Ende, und jede Entscheidung zählt – was du mitnimmst, welchen Weg du gehst, wann du gehst. Und ich komme so viel früher zu etwas Spielbarem.</p>
+<figure>
+<div class="frame"><img src="img/shot-3.jpg" width="1920" height="1080" alt="Treppe aus einer dunklen, verlassenen U-Bahn-Station nach oben. Pre-Alpha, In-Engine."><span class="tag">Pre-Alpha · In-Engine</span></div>
+<figcaption>Der Weg hinaus ist nie weit – aber nie sicher. Testaufbau – Pre-Alpha, In-Engine; das 3D-Kit gilt als KI-Inhalt.</figcaption>
+</figure>
+<p><strong>Was bleibt.</strong> Nur Ego-Perspektive. Die verlassene Stadt im tiefen Winter. Kälte als ständiger Gegner, Verletzungen mit Folgen, Infizierte, die auf Lärm reagieren, und ein Server, der jede Entscheidung trifft. Und diese Seite bleibt ehrlich darüber, was wirklich läuft.</p>
+<p><strong>Was wegfällt.</strong> Die riesige, dauerhafte Insel aus <a href="devlog-1.html?lang=de">Devlog #1</a> liegt auf Eis. Statt einer gewaltigen Karte sind kleinere, dichtere, sorgfältig gebaute Gebiete geplant. Größen und Einzelheiten sind noch offen.</p>
+<p><strong>Wie es weitergeht.</strong> Gerade baue ich den Kern eines Raids: hinein, Beute machen, hinaus oder sterben – und das Ergebnis genau einmal ins Lager übernehmen. Ich zeige es hier, wenn es wirklich läuft – nicht vorher, und ohne Termine, die ich nicht halten kann.</p>
+<p><strong>Jetzt du:</strong> Was würdest du auf einem Raid nie zurücklassen – eine Waffe, warme Kleidung oder etwas, um Wunden zu versorgen?</p>
+<p class="note"><em>AfterFrost ist ein Arbeitstitel. Alle Bilder: Pre-Alpha, In-Engine. Ich nutze KI-Assistenten für Code, Werkzeuge und Dokumentation; einige gekaufte 3D-Modelle gelten als KI-generiert.</em></p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AfterFrost · <span lang="de">Arbeitstitel · alle Bilder Pre-Alpha, In-Engine</span><span lang="en">Working title · all images pre-alpha, in-engine</span></div>
+    <nav><a href="impressum.html">Impressum</a><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></nav>
+  </div>
+</footer>
+
+<script>
+  // ---- Sprache (Startsprache per ?lang=de aus dem Link der Startseite) ----
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === l); });
+    document.querySelectorAll("a[data-langlink]").forEach(function (a) { a.href = "index.html" + (l === "de" ? "?lang=de" : "") + "#devlog"; });
+  }
+  setLang(/[?&]lang=de\b/.test(location.search) ? "de" : "en");
+  document.querySelectorAll(".langs button").forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
+</script>
+</body>
+</html>
